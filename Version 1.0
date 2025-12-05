@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+      
+     <!-- Include this line in your <head> -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<!-- Use this in your <body> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+ <link rel="stylesheet" href="styles.css" />
+      <style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');      
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap');    
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');     
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+      
+      *{
+          margin:0px;
+          padding:0px;
+      }
+      .header{
+       background-color:#DBD7D7;            
+      position:sticky;
+       z-index:10; 
+          top:0;
+       display:flex;   
+justify-content:space-between;          
+      }
+/**.material-symbols-outlined{
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 400,
+  'GRAD' 0,
+  'opsz' 24,
+ 
+}**/
+.material-symbols-outlined{
+ margin-top:40px;   
+ font-size:44px;
+ color:#3838BA; 
+} 
+.header2{
+   
+ height:50px;   
+ display:flex;
+ 
+ justify-content:space-evenly;
+} 
+    .fa-linux {
+        font-size: 38px;
+        color: #333; /* Or any color */
+    }
+
+.text{
+  font-family: "Science Gothic", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "CTRS" 0;
+} 
+.container{  
+display: grid;
+  grid-template-columns:1fr 1fr 1fr; /* 3 columns, the middle column is twice as wide */      
+   gap:20px; 
+} 
+.left{
+ margin-left:100px;   
+    
+}    
+  .header3{
+ background-color:#DBA842;     
+ width:330px; 
+margin-left:250px;  
+border-radius:70px;
+      
+  }
+      .header4{
+        margin:14px;
+         display:flex; 
+      }
+      
+      .header3:hover{
+       border-style:solid;
+       border-color:blue;   
+      }  
+      .fa-apple{
+       margin:3px;   
+      }
+.A{
+  background-color:#DBA842; 
+} 
+.boxA {
+ background-color:#DBD7D7;
+width:250px;
+height:110px;
+ 
+ border-radius:7px; 
+align-content:centre;    
+} 
+    
+
+.boxB{
+  background-color:#DBA842;
+margin-top:14px;    
+width:123px; 
+margin-left:54px;
+border-radius:3px;    
+} .language{
+    margin-left:100px;
+} 
+  
+.lanuage,language2{
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+.boxB:hover{
+  border-style:solid;
+       border-color:blue;   
+} 
+.black{
+background-color:black;  
+width:400px; 
+height:80px;
+border-radius:30px ;  
+margin-left:250px; 
+margin-top:4px;    
+} 
+.black:hover{
+  border-style:solid;
+ border-color:blue;   
+}    
+.letter{
+color :#42ADDB; 
+margin-left:90px;    
+}   
+.text2{
+ margin-left:90px;   
+} 
+.text3{
+  background-color:#DBA842; 
+width:55px;  
+margin-left:90px; 
+margin-top:10px;    
+}  
+.kuchbhi{
+    margin-top:35px;
+    margin-left:12px;
+}
+.container4{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+   margin-left:70px;   
+}
+.container3{
+background-color:#DBD7D7; 
+margin-top:33px;    
+} 
+.footer{ 
+ background-color:black;  
+margin-top:44px;    
+}  
+      .footer2{ 
+          margin-top:0px;
+ background-color:black; 
+display:flex; 
+          
+}  
+.last{
+  color:white;  
+}  
+.lastbox{
+    margin:5px;
+  color:white;  
+}
+ul{
+    margin-left:9px;
+list-style-type:none;    
+}   
+.footern{
+background-color:black;    
+height:800px;    
+}
+.footer_subscribe{
+  background-color:#DBA842;  
+}
+      .mail{
+          margin-right:0px;
+          margin-left:5px;
+          background-color:#6E6767;
+      }
+     .footer_subscribe:hover , .mail:hover{
+     border-style:solid;
+      border-color:blue;   
+     }         
+ 
+      </style>
+  </head>
+  <body>
+      <div class = "header">
+          <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE_Site-Logo.png">     
+         
+       <span class="material-symbols-outlined">menu</span>   
+          
+      </div> 
+      <div class="header2">
+          <div class="text">DOWNLOAD ULTRA EDIT FOR WINDOWS</div>         
+          <div class="image"><img src="https://www.ultraedit.com/wp-content/uploads/2023/01/image-1-1-1.svg"></div>   
+      </div>  
+      <span class="left">Download and try UltraEdit before you buy it! This download includes the full Windows version of the text editor.</span>      
+      <div class="header3">
+        <i class="fa fa-apple" style="font-size:36px"></i>  
+           <i class="fa fa-linux"></i>
+          download mac or linux vesion           
+      </div> 
+      <div class="header4">
+          <img src = "https://www.ultraedit.com/wp-content/uploads/2023/01/Background-2-1.svg">
+          <h class="kuchbhi">Download UltraEdit v2025.1 (released 2025-10-10) | Latest changes </h>
+      </div>      
+      <div class="container">
+          <div class="boxA 1">
+              <div class="language">English</div>
+              <div class= "language2">include all language</div>
+              <div class="boxB">download 32 bit</div>
+          </div>
+                         
+<div class="boxA 1">
+              <div class="language">français</div>
+    <div class="language2">french</div>
+    <div class="boxB">download 32 bit</div>
+</div>          
+                         
+           
+  <div class="boxA 1">
+              <div class="language">华语</div>
+    <div class="language2">chinese</div>
+    <div class="boxB">download 32 bit</div>
+</div>  
+                         
+<div class="boxA 1">
+              <div class="language">日本</div>
+    <div class="language2">Japanese</div>
+    <div class="boxB">download 32 bit</div>
+</div>   
+                        
+       <div class="boxA 1">
+              <div class="language">Italiano</div>
+    <div class="language2">Italian</div>
+    <div class="boxB">download 32 bit</div>
+</div> 
+                        
+<div class="boxA 1">
+              <div class="language">한국어</div>
+    <div class="language2">korean</div>
+    <div class="boxB">download 32 bit</div>
+</div>  
+                        
+<div class="boxA 1">
+              <div class="language">Português brasileiro</div>
+    <div class="language2">Brazilian Portuguese</div>
+    <div class="boxB">download 32 bit</div>
+</div> 
+                         
+          <div class="boxA 1">
+              <div class="language">Deutsch</div>
+    <div class="language2">German</div>
+    <div class="boxB">download 32 bit</div>
+</div> 
+                         
+      <div class="boxA 1">
+              <div class="language">Español</div>
+    <div class="language2">Spanish</div>
+    <div class="boxB">download 32 bit</div>
+</div> 
+                                         
+      </div>  
+      
+      <div class="black">
+          <div class="letter">subscribe to our email</div>
+        <input class="text2" type = "text" placeholder="enter your email">
+          <div class= "text3">sign up</div>
+      </div>  
+      <div class="container3">
+          <pre class="container4">EXE or MSI?
+The EXE builds of our products 
+ are the preferred download for most of our users, 
+ running Windows 10 and later.
+We make MSI builds available for bulk or silent 
+deployments (command line, GPO, SCCM, etc.). 
+Get the UltraEdit MSI installer.
+
+Free trial period
+This application comes with a free, fully 
+functional 7 day trial period. After the trial period expires, 
+you must purchase a license to continue using it.</pre>
+      </div>  
+      <div class="footer">
+          <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Background-2-1.svg">
+          <pre class="last">
+              UltraEdit is the powerful 
+              text editor built for developers,
+              data wranglers, and IT pros handling 
+              large files and complex tasks.</pre>   
+             </div> 
+      <div class ="footer2">
+          <div class="lastbox">
+              <h>company</h>       
+              <ul>
+                  <li>home</li>
+                  <li>contact us</li>
+              </ul>
+           
+          </div>
+          <div class="lastbox">
+              <h>products</h>
+              <ul>
+                  <li>ultra edit</li>
+                  <li>all products</li>
+              </ul>
+          </div>
+         
+      </div>   
+      <div class="footern">
+          <span class="mail">email@gmail.com</span>
+          <span class="footer_subscribe">subscribe</span>
+      </div>
+  
+  </body>
+</html>
